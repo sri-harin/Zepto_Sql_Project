@@ -121,11 +121,6 @@ This dataset is used to analyze product inventory and generate meaningful busine
 
 ---
 
-## ✅ Average Discount Analysis
-![Average Discount](outputs/avg_discount.png)
-
----
-
 # 🚀 How to Run the Project
 
 ## 1️⃣ Create Database
